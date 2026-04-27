@@ -1,7 +1,6 @@
-# STAT53894 – Assignment 4: The Predictive Modeling Challenge
+# Predictive Modeling
 
 **Author:** Folayinka Afolabi  
-**Student ID:** 991843165  
 **Dataset:** [Bank Marketing – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/222/bank+marketing)
 
 ---
@@ -45,7 +44,6 @@ The dataset contains results of direct phone-based marketing campaigns run by a 
 ## Project Structure
 
 ```
-Assignment4_Folayinka_Afolabi_991843165.ipynb
 ├── Task 1 – Dataset Selection & Problem Definition
 ├── Task 2 – Linear Regression (Predicting Call Duration)
 ├── Task 3 – Classification Model Comparison
