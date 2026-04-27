@@ -1,6 +1,6 @@
 # Predictive Modeling
 
-**Author:** Folayinka Afolabi  
+**Author:** Folayinka Olaofe
 **Dataset:** [Bank Marketing – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/222/bank+marketing)
 
 ---
